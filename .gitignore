@@ -1,0 +1,16 @@
+# Embedded git metadata from copied sub-repositories
+.git/
+
+# Build artifacts
+*.o
+*.d
+*.a
+*.so
+*.elf
+*.bin
+*.img
+*.bc
+*.pyc
+*.tests
+__pycache__/
+.DS_Store
